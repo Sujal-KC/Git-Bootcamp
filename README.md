@@ -1,2 +1,2 @@
 # Git Bootcamp classes
-Learning git from the basics.git 
+Learning git from the basics.
